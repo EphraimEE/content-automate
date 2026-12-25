@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local data
+*.db
+*.sqlite3
+backend/media/
+backend/test_*.mp3
+backend/test_*.mp4
+backend/test_*.jpg
+
+# Python / Node
+.venv/
+__pycache__/
+*.egg-info/
+node_modules/
+dist/

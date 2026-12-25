@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-gray-100;
+  }
+}
+
+@layer utilities {
+  .badge-draft { @apply bg-gray-700 text-gray-300; }
+  .badge-generating { @apply bg-yellow-900/50 text-yellow-400; }
+  .badge-ready { @apply bg-green-900/50 text-green-400; }
+  .badge-published { @apply bg-blue-900/50 text-blue-400; }
+  .badge-failed { @apply bg-red-900/50 text-red-400; }
+}
